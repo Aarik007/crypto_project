@@ -1,0 +1,4 @@
+This is a sample file used to demonstrate SHA-256 file hashing and integrity checking.
+It was created as part of the Python Cryptography Toolkit semester project.
+
+You can replace this content with any file you want to hash and verify.
